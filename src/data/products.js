@@ -1,0 +1,123 @@
+export const productsData = [
+  {
+    id: 1,
+    title: "iPhone 15 Pro Max 256GB",
+    price: "R$ 8.999,00",
+    description: "O mais avançado iPhone já criado, com chip A17 Pro.",
+    image: "/images/iPhone15.png",
+    rating: {
+      stars: 5,
+      count: 4.8,
+      reviews: 1234,
+    },
+  },
+  {
+    id: 2,
+    title: "Samsung Galaxy S24 Ultra 512GB",
+    price: "R$ 7.499,00",
+    description: "Galaxy AI revolucionário, S Pen integrada e câmera de 200MP.",
+    image: "/images/GalaxyS24.png",
+    rating: {
+      stars: 5,
+      count: 4.7,
+      reviews: 987,
+    },
+  },
+  {
+    id: 3,
+    title: "MacBook Pro 14 M3 Pro",
+    price: "R$ 15.999,00",
+    description: "Performance profissional com chip M3 Pro.",
+    image: "/images/MacBookPro14.png",
+    rating: {
+      stars: 5,
+      count: 4.9,
+      reviews: 2156,
+    },
+  },
+  {
+    id: 4,
+    title: "Dell XPS 13",
+    price: "R$ 6.799,00",
+    description: "Ultrabook premium com tela InfinityEdge.",
+    image: "/images/DellXPS13.png",
+    rating: {
+      stars: 5,
+      count: 4.6,
+      reviews: 543,
+    },
+  },
+  {
+    id: 5,
+    title: "iPad Pro 12.9 M2",
+    price: "R$ 7.299,00",
+    description: "Tablet Apple com chip M2 e tela Liquid Retina.",
+    image: "/images/iPadPro.png",
+    rating: {
+      stars: 5,
+      count: 4.8,
+      reviews: 1876,
+    },
+  },
+  {
+    id: 6,
+    title: "Samsung Galaxy Tab S9+",
+    price: "R$ 4.999,00",
+    description: "Tablet Android premium com S Pen.",
+    image: "/images/GalaxyTabS9+.png",
+    rating: {
+      stars: 5,
+      count: 4.5,
+      reviews: 432,
+    },
+  },
+  {
+    id: 7,
+    title: "Apple AirPods Pro",
+    price: "R$ 2.399,00",
+    description: "Fones sem fio com cancelamento de ruído.",
+    image: "/images/AppleAirPodsPro.png",
+    rating: {
+      stars: 5,
+      count: 4.7,
+      reviews: 3421,
+    },
+  },
+  {
+    id: 8,
+    title: "Apple Watch Series 9",
+    price: "R$ 4.299,00",
+    description: "Smartwatch com monitoramento completo de saúde.",
+    image: "/images/AppleWatchSeries9.png",
+    rating: {
+      stars: 5,
+      count: 4.6,
+      reviews: 2187,
+    },
+  },
+  {
+    id: 9,
+    title: "Carregador MagSafe 15W",
+    price: "R$ 399,00",
+    description: "Carregador sem fio magnético para iPhone.",
+    image: "/images/CarregadorMagSafe.png",
+    rating: {
+      stars: 4,
+      count: 4.4,
+      reviews: 876,
+    },
+  },
+  {
+    id: 10,
+    title: "Xiaomi 13 Pro",
+    price: "R$ 3.999,00",
+    description: "Smartphone premium com câmeras Leica.",
+    image: "/images/Xiaomi13Pro.png",
+    rating: {
+      stars: 5,
+      count: 4.5,
+      reviews: 654,
+    },
+  },
+];
+
