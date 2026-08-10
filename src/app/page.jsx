@@ -22,7 +22,7 @@ export default function Home() {
     return (
         <>
             <Header
-                title="Apple Store"
+                title="Tupi Store"
                 subtitle="Conheça nossos produtos."
                 totalProducts={products.length}
             />
